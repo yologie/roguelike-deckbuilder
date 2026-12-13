@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kartu Takdir — roguelike deckbuilder di menara candi tiga lantai: Rara sang penari kartu mendaki ruangan demi ruangan, bertarung dengan kartu melawan penjaga yang niatnya terlihat, memilih hadiah kartu, beristirahat di api unggun, dan merebut mahkota Raja Arca.">
+<title>Kartu Takdir — Daki Menara Candi</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0920; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #game {
+    display: block;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+    touch-action: none;
+    cursor: pointer;
+    background: #171033;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="Kartu Takdir: klik ruangan bercahaya di peta menara, mainkan kartu dari tanganmu dengan klik atau tombol angka, baca niat musuh di atas kepalanya, dan akhiri giliran dengan tombol E."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
